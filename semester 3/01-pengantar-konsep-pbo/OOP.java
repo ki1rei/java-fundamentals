@@ -41,6 +41,22 @@ public class OOP {
         System.out.println(product3.getName() + ": " + product3.total(3));
         System.out.println();
 
-        System.out.println("Discount :" + product1.discount(3));
+        float totalBelanja = product1.total(3) + product2.total(1) + product3.total(3);
+
+        System.out.println("Total Belanja: " + totalBelanja);
+        System.out.println("Potongan Diskon: " + discount(totalBelanja));
+        System.out.println("Total Setelah Diskon: " + totalFinal(totalBelanja));
+    }
+
+    static float discount(float total) {
+        if (total >= 100000) {
+            return total * 0.10f;
+        } else {
+            return 0;
+        }
+    }
+
+    static float totalFinal(float total) {
+        return total - discount(total);
     }
 }

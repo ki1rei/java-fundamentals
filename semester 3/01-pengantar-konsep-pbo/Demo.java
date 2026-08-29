@@ -9,7 +9,7 @@ public class Demo {
 
         Digicam digicam = new Digicam(20,32,80);
 
-        Kalimba kalimba = new Kalimba(17,"Akrilik","Transparan");
+        Kalimba kalimba = new Kalimba(17,"Transparan","Akrilik");
 
 
         System.out.println("Pensil: ");
