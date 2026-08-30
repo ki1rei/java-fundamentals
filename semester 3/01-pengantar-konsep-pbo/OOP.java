@@ -11,15 +11,6 @@ class Product {
         return price * quantity;
     }
 
-    public float discount (int quantity) {
-        float total = price * quantity;
-        if (total >= 100000) {
-            return total * 0.10f;
-        }else{
-            return 0;
-        }
-    }
-
     public String getName() {
         return itemName;
     }
