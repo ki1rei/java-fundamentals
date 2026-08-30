@@ -55,7 +55,7 @@ public class Kalimba {
 
     public void printInfo() {
         System.out.println("Jumlah tuts : " + jumlahTuts);
-        System.out.println("Bahan : " + bahan);
         System.out.println("Warna : " + warna);
+        System.out.println("Bahan : " + bahan);
     }
 }
